@@ -35,7 +35,13 @@ I develop and maintain Synego using **Google Gemini** and **Google Antigravity**
 - **Google Gemini** is used for architecture exploration, design iteration, research synthesis, and optionally synthetic dataset generation.
 - **Google Antigravity** is used as an agentic development environment for writing code, documentation, and managing repository workflows.
 
-All changes to `main` are reviewed and landed via pull requests.
+All changes to `main` are reviewed and squash-merged via pull requests using [Conventional Commits](https://www.conventionalcommits.org/), with automated semantic versioning and changelogs managed by [Release Please](https://github.com/googleapis/release-please).
+
+To enable local commit message validation after cloning:
+
+```bash
+git config core.hooksPath .githooks
+```
 
 ## License
 
